@@ -75,7 +75,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 
 ```bash
 # Clone the repository
-git clone https://github.com/bartosz0718/event-ticket-sass
+git clone https://github.com/bartosz0718/event-ticket-saas
 
 # Install dependencies
 npm install
