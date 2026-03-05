@@ -75,7 +75,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 
 ```bash
 # Clone the repository
-git clone https://github.com/sonnysangha/ticket-marketplace-saas-nextjs15-convex-clerk-stripe-connect
+git clone https://github.com/bartosz0718/event-ticket-sass
 
 # Install dependencies
 npm install
@@ -219,60 +219,3 @@ Note: Make sure your webhook endpoint (`/api/webhooks/stripe`) is properly confi
 3. Receive ticket offer
 4. Complete purchase within time limit
 5. Access digital ticket with QR cod
-
-## Join the worlds best developer course & community Zero to Full Stack Hero! 🚀
-
-### Want to Master Modern Web Development?
-
-This project was built as part of the [Zero to Full Stack Hero 2.0](https://www.papareact.com/course) course, taught by Sonny Sangha. Join thousands of developers and learn how to build projects like this and much more!
-
-#### What You'll Get:
-
-- 📚 Comprehensive Full Stack Development Training
-- 🎯 50+ Real-World Projects
-- 🤝 Access to the PAPAFAM Developer Community
-- 🎓 Weekly Live Coaching Calls with Sonny
-- 🤖 AI & SaaS Development Modules
-- 💼 Career Guidance & Interview Prep
-
-#### Course Features:
-
-- Lifetime Access to All Content
-- Live Coaching Sessions
-- Private Discord Community
-- AI Mastery Module
-- SaaS Development Track
-- And much more!
-
-[Join Zero to Full Stack Hero Today!](https://www.papareact.com/course)
-
-## Support
-
-For support, email team@papareact.com
-
----
-
-Built with ❤️ for the PAPAFAM
-
-### Handling Refunds and Cancellations
-
-1. Event organizers can cancel events from their dashboard
-2. System automatically processes refunds for all ticket holders
-3. Refund status can be tracked in user dashboard
-
-### User Experience
-
-1. Real-time Feedback
-
-   - Instant purchase confirmations
-   - Queue position updates
-   - Error notifications
-   - Success page
-   - Ticket status
-
-2. Interactive Elements
-   - Animated buttons and cards
-   - Loading states
-   - Progress indicators
-   - Skeleton loaders
-   - Smooth transitions
